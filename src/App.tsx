@@ -1,9 +1,12 @@
 import Card from "./components/Card";
 import Credits from "./components/Credits";
 
+const singleCardStyle = "max-w-7xl mx-auto";
+// const multCardStyle = "grid grid-cols-4 gap-4 p-8"
+
 const App = () => {
   return (
-    <div className="max-w-7xl mx-auto">
+    <div className={singleCardStyle}>
       <Card
         name="Sarah Dole"
         profilePic="profile-thumbnail.png"

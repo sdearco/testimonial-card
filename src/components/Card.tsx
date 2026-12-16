@@ -4,10 +4,10 @@ interface CardProps {
   message: string;
 }
 
-const Card = ({ name, profilePic, message }: CardProps) => {
-  const cardStyle =
-    "border-white bg-white rounded-md shadow-sm shadow-neutral-400 p-6 m-auto mt-48 w-85";
+const cardStyle =
+  "border-white bg-white rounded-md shadow-sm shadow-neutral-400 p-6 m-auto mt-48 w-85";
 
+const Card = ({ name, profilePic, message }: CardProps) => {
   return (
     <div className={cardStyle}>
       <div className="flex items-center gap-4 mb-4">
